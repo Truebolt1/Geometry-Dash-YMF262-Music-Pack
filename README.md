@@ -1,4 +1,4 @@
-# Geometry-Dash YMF262 Music Pack
+# Geometry Dash YMF262 Music Pack
 Geometry Dash OPL3 (YMF262) Music Pack
 
 This pack replaces the main level songs, menu loop, and practice mode themes
